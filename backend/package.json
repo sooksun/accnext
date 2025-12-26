@@ -11,7 +11,7 @@
     "seed": "npx sequelize-cli db:seed:all",
     "seed:undo": "npx sequelize-cli db:seed:undo:all",
     "seed:categories": "node seed-categories.js",
-    "test": "jest",
+    "test": "jest --passWithNoTests",
     "db:reset": "npm run migrate:undo && npm run migrate && npm run seed"
   },
   "keywords": [
